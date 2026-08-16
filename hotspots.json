@@ -1,0 +1,162 @@
+[
+  {
+    "name": "玉米",
+    "desc": "",
+    "top": 21.2,
+    "left": 7.73333,
+    "width": 12,
+    "height": 7.5
+  },
+  {
+    "name": "长鳍金枪鱼",
+    "desc": "",
+    "top": 11,
+    "left": 8.17778,
+    "width": 14,
+    "height": 10
+  },
+  {
+    "name": "帆立贝",
+    "desc": "",
+    "top": 20.4953,
+    "left": 54.0444,
+    "width": 20,
+    "height": 7
+  },
+  {
+    "name": "赤虾",
+    "desc": "",
+    "top": 18.0453,
+    "left": 81.2444,
+    "width": 12,
+    "height": 8
+  },
+  {
+    "name": "鲍鱼",
+    "desc": "",
+    "top": 11.4453,
+    "left": 86.6667,
+    "width": 12,
+    "height": 5
+  },
+  {
+    "name": "鹅肝",
+    "desc": "",
+    "top": 14.4953,
+    "left": 56.8,
+    "width": 20,
+    "height": 5
+  },
+  {
+    "name": "鸡肉叉烧",
+    "desc": "",
+    "top": 9.64531,
+    "left": 69.8667,
+    "width": 12,
+    "height": 5
+  },
+  {
+    "name": "竹节虾",
+    "desc": "",
+    "top": 51,
+    "left": 26,
+    "width": 18,
+    "height": 7
+  },
+  {
+    "name": "金吉鱼",
+    "desc": "",
+    "top": 42,
+    "left": 26,
+    "width": 18,
+    "height": 8
+  },
+  {
+    "name": "月亮鱼",
+    "desc": "",
+    "top": 50.5,
+    "left": 6,
+    "width": 15,
+    "height": 7
+  },
+  {
+    "name": "咖啡",
+    "desc": "",
+    "top": 46,
+    "left": 66,
+    "width": 15,
+    "height": 13
+  },
+  {
+    "name": "鸡软骨",
+    "desc": "",
+    "top": 41.9953,
+    "left": 9.6,
+    "width": 12,
+    "height": 8
+  },
+  {
+    "name": "新热点",
+    "desc": "",
+    "top": 81,
+    "left": 62,
+    "width": 12,
+    "height": 7
+  },
+  {
+    "name": "桃桃",
+    "desc": "",
+    "top": 76.0453,
+    "left": 80.3556,
+    "width": 12,
+    "height": 12
+  },
+  {
+    "name": "薄荷蛋糕",
+    "desc": "",
+    "top": 72,
+    "left": 60,
+    "width": 20,
+    "height": 8
+  },
+  {
+    "name": "鸡肉乌冬",
+    "desc": "",
+    "top": 74,
+    "left": 24,
+    "width": 20,
+    "height": 11
+  },
+  {
+    "name": "薯条",
+    "desc": "",
+    "top": 70,
+    "left": 12,
+    "width": 12,
+    "height": 10
+  },
+  {
+    "name": "蟹肉",
+    "desc": "",
+    "top": 80.5,
+    "left": 12,
+    "width": 12,
+    "height": 8
+  },
+  {
+    "name": "玉米天妇罗",
+    "desc": "",
+    "top": 21,
+    "left": 31.4667,
+    "width": 12,
+    "height": 7
+  },
+  {
+    "name": "鳗鱼",
+    "desc": "",
+    "top": 10.3453,
+    "left": 30,
+    "width": 15,
+    "height": 10
+  }
+]

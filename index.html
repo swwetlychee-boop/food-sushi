@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>美食互动图</title>
+  <link rel="stylesheet" href="styles.css?v=20260817-center-popup">
+</head>
+<body>
+  <div class="image-container">
+    <img id="food-image" src="food.jpg" alt="美食图片">
+  </div>
+
+  <div id="info-modal" class="modal hidden" role="dialog" aria-hidden="true">
+    <div class="modal-content" role="document">
+      <button id="modal-close" class="modal-close" aria-label="关闭">×</button>
+      <h2 id="food-title"></h2>
+      <div class="rating-row">
+        <div id="food-rating" class="star-rating" aria-label="评分"></div>
+      </div>
+      <div class="description-card">
+        <div id="food-description"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js?v=20260817-center-popup"></script>
+</body>
+</html>
